@@ -1,0 +1,7 @@
+[core]
+    no_scm = True
+    remote = localstore
+['remote "localstore"']
+    url = ../dvc-storage
+['remote "lesson11model"']
+    url = s3://lesson11model
